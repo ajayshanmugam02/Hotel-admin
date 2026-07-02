@@ -1,0 +1,174 @@
+/* ===========================
+   KITCHEN BOARD
+=========================== */
+
+.kitchen-board{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(280px,1fr));
+    gap:24px;
+    margin-top:30px;
+    align-items:flex-start;
+}
+
+/* ===========================
+   COLUMN
+=========================== */
+
+.kitchen-column{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.column-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:2px;
+}
+
+.column-header h2{
+    font-size:17px;
+    font-weight:600;
+    color:#222;
+    margin:0;
+}
+
+.column-header span{
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    background:#FFE7CC;
+    color:#FF7A00;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:13px;
+    font-weight:600;
+}
+
+/* ===========================
+   ORDER CARD
+=========================== */
+
+.order-card{
+    background:#ffffff;
+    border:1px solid #ECECEC;
+    border-radius:18px;
+    padding:18px;
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+    transition:.2s;
+}
+
+.order-card:hover{
+    transform:translateY(-2px);
+}
+
+/* ===========================
+   ORDER HEADER
+=========================== */
+
+.order-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    margin-bottom:14px;
+}
+
+.order-header h3{
+    margin:0;
+    color:#FF7A00;
+    font-size:17px;
+    font-weight:700;
+}
+
+.order-header span{
+    color:#777;
+    font-size:13px;
+    font-weight:500;
+}
+
+/* ===========================
+   TABLE
+=========================== */
+
+.table-number{
+    margin:0 0 15px;
+    color:#666;
+    font-size:16px;
+    font-weight:500;
+}
+
+/* ===========================
+   ITEMS
+=========================== */
+
+.items-list{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.items-list li{
+    font-size:14px;
+    color:#444;
+    margin-bottom:8px;
+    line-height:1.4;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.order-footer{
+    margin-top:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+}
+
+.order-footer span{
+    font-size:14px;
+    color:#555;
+    line-height:1.4;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.advance-btn{
+    border:none;
+    background:#FF7A00;
+    color:#fff;
+    border-radius:22px;
+    padding:9px 18px;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.advance-btn:hover{
+    background:#E96C00;
+}
+.page-title h1{
+    margin:0;
+    font-size:30px;
+    font-weight:700;
+}
+
+.page-title p{
+    margin-top:6px;
+    color:#666;
+    font-size:16px;
+}
+
+.top-section{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    padding-bottom:22px;
+    margin-bottom:28px;
+    border-bottom:1px solid #EAEAEA;
+}

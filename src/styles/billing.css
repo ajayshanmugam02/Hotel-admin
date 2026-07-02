@@ -1,0 +1,337 @@
+.table-container{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    margin-top:25px;
+    border:1px solid #ececec;
+}
+
+.billing-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.billing-table th{
+    text-align:left;
+    padding:15px;
+    color:#666;
+    border-bottom:1px solid #ececec;
+}
+
+.billing-table td{
+    padding:18px 15px;
+    border-bottom:1px solid #f2f2f2;
+}
+
+.status{
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.paid{
+    background:#dff7e8;
+    color:#17994b;
+}
+
+.pending{
+    background:#fff4cf;
+    color:#d48806;
+}
+
+.refunded{
+    background:#ffdce3;
+    color:#cf2f60;
+}
+.table-toolbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:25px 0 15px;
+    gap:15px;
+}
+
+.search-input{
+    flex:1;
+    background:white;
+    border:1px solid #ececec;
+    border-radius:12px;
+    padding:12px 15px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.search-input input{
+    border:none;
+    outline:none;
+    width:100%;
+    font-size:14px;
+}
+
+.table-toolbar select{
+    padding:12px 16px;
+    border-radius:12px;
+    border:1px solid #ececec;
+    background:white;
+}
+
+.export-btn{
+    background:#ff7a00;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:12px;
+    font-weight:600;
+}
+.billing-layout{
+
+    display:flex;
+
+    background:#FFF8F1;
+}
+
+.billing-content{
+
+    margin-left:260px;
+
+    width:100%;
+
+    padding:20px 30px;
+}
+
+.top-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    padding-bottom: 22px;
+    margin-bottom: 28px;
+
+    border-bottom: 1px solid #EAEAEA;
+}
+.page-title h1{
+
+    margin:0;
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:#222;
+
+    line-height:1.1;
+
+}
+
+.page-title p{
+
+    margin-top:4px;
+
+    font-size:14px;
+
+    color:#777;
+
+    font-weight:400;
+
+}
+/* ===========================
+   BILLING TABLE
+=========================== */
+
+.table-container{
+    margin-top:20px;
+}
+
+.billing-table{
+    background:#fff;
+    border-radius:18px;
+    border:1px solid #ececec;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+}
+
+.billing-table table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.billing-table thead{
+    background:#fafafa;
+}
+
+.billing-table th{
+
+    padding:16px;
+
+    text-align:left;
+
+    font-size:14px;
+
+    color:#666;
+
+    font-weight:600;
+
+    border-bottom:1px solid #ececec;
+}
+
+.billing-table td{
+
+    padding:16px;
+
+    font-size:14px;
+
+    border-bottom:1px solid #f2f2f2;
+}
+
+.billing-table tbody tr:hover{
+
+    background:#fff8f1;
+}
+
+/* Status */
+
+.status{
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+
+    font-weight:600;
+}
+
+.status.paid{
+
+    background:#dff7e8;
+
+    color:#1b8c4c;
+}
+
+.status.pending{
+
+    background:#fff4d6;
+
+    color:#b78103;
+}
+
+.status.refunded{
+
+    background:#ffe2e5;
+
+    color:#d33b49;
+}
+
+/* Buttons */
+
+.action-btn{
+
+    width:36px;
+
+    height:36px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#f7f7f7;
+
+    margin-right:8px;
+
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+.action-btn:hover{
+
+    background:#ececec;
+}
+
+.refund-btn{
+
+    border:none;
+
+    background:#fff3e7;
+
+    color:#ff7a00;
+
+    padding:8px 14px;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    transition:.2s;
+}
+
+.refund-btn:hover{
+
+    background:#ffe4c5;
+}
+.invoice-number{
+    color: #FF7A00;      /* Saffron orange */
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.invoice-number:hover{
+    color: #E66A00;
+    text-decoration: underline;
+}
+.modal-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.4);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.modal{
+  background:#fff;
+  width:420px;
+  padding:30px;
+  border-radius:16px;
+}
+
+.close-btn{
+  margin-top:20px;
+  padding:10px 18px;
+  background:#FF7A00;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+.search-toolbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:20px 0;
+}
+
+.search-toolbar input{
+    width:320px;
+    padding:10px 15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    outline:none;
+}
+
+.search-toolbar select{
+    padding:10px 15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    cursor:pointer;
+}
